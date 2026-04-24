@@ -8,11 +8,13 @@ macro_rules! ast {
             ),* $(,)?
         }
     ) => {
+        #[derive(Debug, Clone)]
         pub enum $ident {
             $( $node($node) ),*
         }
         
         $(
+            #[derive(Debug, Clone)]
             pub struct $node {
                 $( $field: $ty ),*
             }
@@ -47,4 +49,4 @@ pub use expr::*;
 pub use stmt::*;
 pub use types::*;
 
-pub type Program = Vec<Stmt>;
+pub type Program = Block;

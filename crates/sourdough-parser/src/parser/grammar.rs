@@ -14,7 +14,7 @@ impl Parser<'_> {
 
     pub(super) fn parse_block(&mut self) -> Result<Block> {
         self.expect(Token::LBrace)?;
-        let mut block: Block = Vec::new();
+        let mut block= Vec::new();
 
         loop {
             match self.cursor.peek() {

@@ -39,7 +39,6 @@ impl Parser<'_> {
 }
 
 impl Parser<'_> {
-
     fn parse_postfix(&mut self, mut expr: Expr) -> Result<Expr> {
         loop {
             expr = match self.cursor.peek() {

@@ -17,7 +17,7 @@ impl<'a> Parser<'a> {
     }
 
     pub(crate) fn parse(mut self) -> Result<Program> {
-        let mut program: Program = Vec::new();
+        let mut program = Vec::new();
         while !self.cursor.is_at_end() {
             program.push(self.parse_stmt()?);
         }

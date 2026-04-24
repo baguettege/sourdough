@@ -1,3 +1,4 @@
+#[derive(Debug, Clone)]
 pub enum LiteralKind {
     Nil,
     Number(f64),
@@ -5,7 +6,7 @@ pub enum LiteralKind {
     String(String),
 }
 
-#[derive(Copy, Clone)]
+#[derive(Debug, Copy, Clone)]
 pub enum BinOp {
     Mul,
     Div,
@@ -27,7 +28,7 @@ pub enum BinOp {
     Or,
 }
 
-#[derive(Copy, Clone)]
+#[derive(Debug, Copy, Clone)]
 pub enum UnOp {
     Not,
     Neg,
